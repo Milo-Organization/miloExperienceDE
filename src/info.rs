@@ -16,7 +16,7 @@ use uno::text::Style;
 use uno::{files, network};
 
 const SYSTEM: &str = "miloOS 26.12";
-const DESKTOP: &str = "miloExperience Philly on unoKernel";
+const DESKTOP: &str = "miloExperience Philly Q4 on unoKernel";
 
 const WIDTH: i32 = 340;
 const PADDING: i32 = 20;

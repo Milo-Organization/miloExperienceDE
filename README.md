@@ -1,6 +1,6 @@
 # miloExperienceDE
 
-**miloExperience Philly**, the desktop of miloOS 26.12.
+**miloExperience Philly Q4**, the desktop of miloOS 26.12. The [changelog](CHANGELOG.md) says what is in it.
 
 The desktop environment for miloOS, an operating system built for
 [unoKernel](https://github.com/Milo-Organization/unoKernel). The desktop is one program, which draws everything on the screen: the windows of
@@ -89,6 +89,12 @@ Copy `desktop`, `web`, `monitor`, `calculator`, `game` and `tailnet` from `targe
 boot drive, next to unoKernel. To start it by itself, put `run desktop` into
 `autostart.txt`. Only a desktop that the kernel's prompt has started can let people sign in, lock the
 screen and answer sudo.
+
+## License
+
+miloExperienceDE is licensed under the [Apache License 2.0](LICENSE). You can use, change and share it, including commercially. If you distribute it or something based on it, include the license, keep the existing copyright notices, state which files you changed, and carry over the credit in [NOTICE](NOTICE).
+
+The wallpaper photos are in the public domain, see [their credits](wallpapers/CREDITS.md). [Another note](pictures/README.md) is about the other pictures.
 
 ## Contributors
 rigatoni534 - Main developer
