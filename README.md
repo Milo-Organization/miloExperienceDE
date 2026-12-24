@@ -99,4 +99,3 @@ The wallpaper photos are in the public domain, see [their credits](wallpapers/CR
 ## Contributors
 rigatoni534 - Main developer
 
-WeWaffles - Secondary developer
