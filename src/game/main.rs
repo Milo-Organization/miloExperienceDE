@@ -7,13 +7,15 @@
 
 extern crate alloc;
 
-#[path = "../app.rs"]
+#[path = "../shared/app.rs"]
 mod app;
 mod draw;
 mod milo;
-#[path = "../picture/mod.rs"]
+#[path = "../shared/picture/mod.rs"]
 #[allow(dead_code)]
 mod picture;
+#[path = "../shared/scale.rs"]
+mod scale;
 mod sounds;
 mod world;
 

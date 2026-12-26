@@ -13,7 +13,7 @@ uno = { git = "https://github.com/Milo-Organization/unoKernel", version = "1.5.0
 # The kernel starts programs by this name, as in "run desktop".
 [[bin]]
 name = "desktop"
-path = "src/main.rs"
+path = "src/desktop/main.rs"
 
 # The web browser, a program of its own.
 [[bin]]

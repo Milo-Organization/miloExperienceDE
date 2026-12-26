@@ -8,3 +8,7 @@ used in the miloOS project, developed by Milo Organization
 The photos in wallpapers are in the public domain, as wallpapers/CREDITS.md
 says.
 pictures/README.md is about the other pictures.
+
+The files kinds.bin and alphabets.bin in src/web/script/library/pattern were made
+from the Unicode Character Database, Copyright 1991-2026 Unicode, Inc., under the
+Unicode License v3 (https://www.unicode.org/license.txt).

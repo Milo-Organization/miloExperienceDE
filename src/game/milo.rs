@@ -1,6 +1,7 @@
 //! Milo himself: his photo as the head, on a small drawn body that runs.
 
-use crate::picture::{Picture, jpeg, scale};
+use crate::picture::{Picture, jpeg};
+use crate::scale;
 use alloc::vec::Vec;
 use uno::drawing::{Area, Canvas};
 

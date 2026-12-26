@@ -8,7 +8,7 @@
 
 extern crate alloc;
 
-#[path = "../app.rs"]
+#[path = "../shared/app.rs"]
 mod app;
 mod draw;
 

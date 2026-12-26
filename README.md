@@ -16,7 +16,7 @@ all others, a floating taskbar, a top bar, and panels of glass that bend what is
 - **Users:** a screen to sign in, a lock, and the question if a program may have root (`sudo`). It
   shows which program really asks. Everyone has their own wallpaper, colors and pinned apps.
 
-A small [web browser](#web) comes with it, and [a few apps](#apps).
+A [web browser](#web) comes with it, and [a few apps](#apps).
 
 [DESIGN.md](DESIGN.md) says how everything should look and feel.
 
@@ -34,6 +34,7 @@ A small [web browser](#web) comes with it, and [a few apps](#apps).
 | Alt+F4 | close a window |
 | Ctrl+Alt+T | open a terminal |
 | Ctrl+Shift+Escape | see what is running, and stop it |
+| Windows+Space, or click the two letters in the top bar | go to the other keyboard layout, if you have chosen two in the settings |
 | Windows+L | lock the screen. If you have a password, sleep does that too, and so does leaving it alone for 15 minutes. The power menu changes that time |
 | Power button | choose what to turn off, twice to turn off right away |
 
@@ -56,23 +57,43 @@ with unoKernel.
 
 ## Web
 
-`web` shows pages as text with headings, lists, links, pictures and forms, in the colors of the
-desktop. It does not run the programs that pages bring along, and leaves out how they want to look. So it is good
-for reading, but not for web apps, videos, or anything that needs an account.
+`web` shows pages the way they want to look (HTML and CSS), and runs their scripts (JavaScript). All of
+it is written from scratch, in `src/web`. Sites like Wikipedia, GitHub, Reddit and YouTube open in it.
+Videos work as MP4 files with H.264 pictures, also when a site sends them in small parts (`MediaSource`),
+as the players hls.js and dash.js do. YouTube plays only the first half minute or so of a video, as it wants
+proof of a browser that it knows. WebM, protected videos and subtitles are missing. Sound works as MP3, WAV and AAC.
+Space and the arrow keys are for the player that you clicked last, and pages cannot make noise before you
+click or type something on them.
+Pages can be in most languages, also from right to left. Indian scripts and colored emoji are missing.
+Scripts of a page run a bit at a time, so one that never ends does not stop the other tabs.
 
 | Do this | To |
 | --- | --- |
 | Ctrl+L | type an address, or words to search for with DuckDuckGo |
 | Alt+Left, Alt+Right | go back or forward |
 | F5 or Ctrl+R | load the page again |
+| Ctrl+T, Ctrl+W | open a tab, or close it. Ctrl+Shift+T brings the last one back |
+| Ctrl+Tab, Ctrl+1 to 9 | go to another tab |
+| Drag a tab | move it, also into a group or out of it |
+| Right-click a tab | put it into a group. A group has a name and a color, and a click on it hides its tabs |
 | Tab | go to the next field of a form, which Enter sends |
 | Escape | stop loading |
-| Middle-click a link | open it in a window of its own |
+| Click the lock, or "Not secure" | sign out of a site and forget what it keeps, or forget all sites |
+| Middle-click a link | open it in a tab of its own |
 | Right-click a link, a picture or the page | copy its address, or save it |
+| Drag over text | mark it. Two clicks mark a word, and three mark all text around it. Shift+click goes on from there |
+| Ctrl+C, Ctrl+X, Ctrl+V | copy, cut or paste. In fields, Ctrl+Left and Ctrl+Right go over whole words |
+| Ctrl+A | mark everything on the page or in the field |
+| Right-click marked text | copy it, or search for it |
 
 Addresses without `http://` use a secure connection (TLS 1.3), and there is no way around a wrong
-certificate. Forms on secure pages cannot send anything over an open connection. There are no cookies,
-and no history on the disk. Pictures can be JPEG, PNG or WebP.
+certificate. Forms on secure pages cannot send anything over an open connection. No history is on the
+disk. Pictures can be JPEG, PNG, WebP or SVG.
+
+Sites can keep you signed in. Their cookies, and what else they store, are in `settings/web` in the folder
+of the user. Other users cannot read them there, but they are not encrypted. Pictures and scripts from
+other sites never get or set cookies, so these cannot follow you from site to site. Which servers belong
+to the same site is a guess from their names, as there is no complete list in here.
 
 Files that cannot be shown get saved in the folder `Downloads` of the user. The strip at the bottom shows how far they are, and
 stops them. A file only gets its name when all of it is there, until then it ends with `.part`. Nothing

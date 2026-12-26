@@ -1,0 +1,5 @@
+/* Only for pages that say nothing about how they look. */
+html { color-scheme: light dark; background: light-dark(#fff, #1b1b20); line-height: 1.5 }
+body { max-width: 760px; margin: 24px auto; padding: 0 20px }
+img { max-width: 100%; height: auto }
+td, th { padding: 4px 8px }

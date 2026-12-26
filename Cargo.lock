@@ -12,4 +12,12 @@ dependencies = [
 [[package]]
 name = "uno"
 version = "1.5.0"
-source = "git+https://github.com/Milo-Organization/unoKernel#b6f4b8ba12edb7079d9b81214356c2b1b358256a"
+source = "git+https://github.com/Milo-Organization/unoKernel#bfd112580c82e84a27ef8b5494c2256e40b54840"
+dependencies = [
+ "uno_shared",
+]
+
+[[package]]
+name = "uno_shared"
+version = "1.5.0"
+source = "git+https://github.com/Milo-Organization/unoKernel#bfd112580c82e84a27ef8b5494c2256e40b54840"

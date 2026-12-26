@@ -1,0 +1,104 @@
+/* How the usual tags look, before a page changes anything. */
+address, article, aside, blockquote, body, center, dd, details, dialog, dir, div, dl, dt,
+fieldset, figcaption, figure, footer, form, h1, h2, h3, h4, h5, h6, header, hgroup, hr, html,
+legend, listing, main, menu, nav, ol, optgroup, option, p, plaintext, pre, search, section,
+summary, ul, xmp { display: block }
+
+area, audio:not([controls]), base, basefont, datalist, embed, head, link, meta, noembed,
+noframes, noscript, object, param, rp, script, source, style, template, title, track, dialog:not([open]),
+[hidden]:not([hidden="until-found"]), input[type="hidden"], details:not([open]) > :not(summary:first-of-type),
+frame, frameset { display: none }
+
+body { margin: 8px }
+p, dl, ul, ol, menu, dir, blockquote, figure, pre, listing, xmp, plaintext { margin: 1em 0 }
+blockquote, figure { margin: 1em 40px }
+dd { margin-left: 40px }
+ul, ol, menu, dir { padding-inline-start: 40px }
+:is(ul, ol, menu, dir, dl) :is(ul, ol, menu, dir, dl) { margin-top: 0; margin-bottom: 0 }
+ul, menu, dir { list-style-type: disc }
+ol { list-style-type: decimal }
+ul ul, ol ul { list-style-type: circle }
+ul ul ul, ol ul ul, ul ol ul, ol ol ul { list-style-type: square }
+ol[type="a"] { list-style-type: lower-alpha }
+ol[type="i"] { list-style-type: lower-roman }
+li { display: list-item }
+summary { display: list-item; list-style: inside; cursor: pointer }
+
+h1 { font-size: 2em; margin: 0.67em 0 }
+h2 { font-size: 1.5em; margin: 0.83em 0 }
+h3 { font-size: 1.17em; margin: 1em 0 }
+h4 { margin: 1.33em 0 }
+h5 { font-size: 0.83em; margin: 1.67em 0 }
+h6 { font-size: 0.67em; margin: 2.33em 0 }
+h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: bold }
+i, em, cite, var, dfn, address { font-style: italic }
+code, kbd, samp, tt, pre, listing, xmp, plaintext { font-family: monospace; font-size: 0.8125em }
+pre code, pre kbd, pre samp, pre tt, code code { font-size: 1em }
+pre, listing, xmp, plaintext { white-space: pre }
+small { font-size: 0.83em }
+big { font-size: 1.2em }
+sub { vertical-align: sub; font-size: 0.75em }
+sup { vertical-align: super; font-size: 0.75em }
+u, ins { text-decoration: underline }
+s, strike, del { text-decoration: line-through }
+abbr[title] { text-decoration: underline }
+mark { background: #ff0; color: #000 }
+a:any-link { color: light-dark(#0645ad, #8ab4f8); text-decoration: underline; cursor: pointer }
+center { text-align: -webkit-center }
+nobr { white-space: nowrap }
+q::before { content: open-quote }
+q::after { content: close-quote }
+br { display: inline }
+
+hr { border: 1px solid light-dark(#999, #666); border-width: 1px 0 0; margin: 0.5em auto; color: gray }
+
+table { display: table; border-spacing: 2px; border-collapse: separate; box-sizing: border-box; text-indent: 0 }
+caption { display: table-caption; text-align: center }
+colgroup, col { display: table-column }
+thead, tbody, tfoot { display: table-row-group; vertical-align: middle }
+tr { display: table-row }
+td, th { display: table-cell; padding: 1px; vertical-align: middle }
+th { text-align: center }
+
+img, svg, video, canvas, iframe, picture, audio { display: inline-block }
+picture { display: inline }
+img { object-fit: fill }
+iframe { width: 300px; height: 150px }
+video { background: #000; object-fit: contain }
+audio { width: 300px; height: 40px }
+iframe { border: 1px solid #999 }
+svg { overflow: hidden }
+
+fieldset { border: 1px solid #999; margin: 0 2px; padding: 0.35em 0.75em 0.625em }
+legend { padding: 0 2px }
+button, input, select, textarea {
+  display: inline-block; font-size: 13.333px; font-weight: 400; font-style: normal;
+  letter-spacing: normal; line-height: normal; text-transform: none; text-indent: 0;
+  text-align: start; white-space: normal; color: light-dark(#111, #eee); box-sizing: border-box;
+  margin: 0; font-family: sans-serif
+}
+input, select, textarea {
+  padding: 3px 6px; border: 1px solid light-dark(#8a8a93, #77777f); border-radius: 4px;
+  background: light-dark(#fff, #26262c)
+}
+input, select { white-space: pre }
+select { padding-right: 22px }
+textarea { white-space: pre-wrap }
+input:is([type="checkbox"], [type="radio"]) { width: 14px; height: 14px; margin: 3px 3px 3px 4px; padding: 0 }
+input[type="radio"] { border-radius: 50% }
+input[type="range"] { width: 130px; height: 16px; border: 0; background: none; padding: 0 }
+input[type="color"] { width: 50px }
+input[type="file"] { border: 0; background: none; width: 250px }
+button, input, select { user-select: none }
+button, input:is([type="submit"], [type="reset"], [type="button"]) {
+  text-align: center; padding: 3px 10px; border: 1px solid light-dark(#8a8a93, #77777f);
+  border-radius: 4px; background: light-dark(#efeff2, #3a3a42); cursor: pointer
+}
+input[type="image"] { padding: 0; border: 0; background: none }
+:is(button, input, select, textarea):disabled { color: gray }
+::placeholder { color: light-dark(#757575, #9a9aa2) }
+progress, meter { display: inline-block; width: 160px; height: 14px; border-radius: 7px; background: light-dark(#ddd, #444) }
+[popover] { position: fixed; inset: 0; margin: auto; border: 2px solid; padding: 0.25em; width: fit-content; height: fit-content; background: light-dark(#fff, #222) }
+[popover]:not([popover-open]) { display: none }
+dialog { position: absolute; left: 0; right: 0; margin: auto; border: 2px solid; padding: 1em; width: fit-content; background: light-dark(#fff, #222) }
+marquee { display: inline-block; width: 100% }
